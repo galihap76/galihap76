@@ -1,14 +1,11 @@
 # Hi, I'm Galih 👋
 
-**Backend Developer | PHP & Laravel | Application Security**
-
-I'm a developer interested in building web applications, designing backend systems, and exploring application security. I primarily work with PHP and Laravel, with an interest in ethical penetration testing and web security. I've also built independent projects including WebNikahanku a digital invitation SaaS that I previously developed and operated. 
+I'm a developer interested in building web applications, designing backend systems, and exploring application security. I primarily work with PHP and Laravel, with an interest in ethical penetration testing and web security.
 
 ## What I Work On
 
-- **Backend Development** — Building web applications and backend systems with PHP and Laravel.
-- **Application Security** — Exploring security testing and vulnerability assessment in authorized environments.
-- **Independent Projects** — Developing personal projects and working on private client projects.
+- **Independent Projects** - Developing personal projects and working on private client projects.
+- **Penetration Testing** - Do security testing and vulnerability assessment in authorized environments.
 
 ## Projects
 
@@ -16,22 +13,21 @@ I work on both public and private projects. Some repositories are kept private, 
 
 🌐 **Portfolio & Projects:** [Visit my website](https://galihdev.my.id/)
 
-## Tech Stack
+## Languages and Tools
 
-**Primary Stack**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql" alt="Primary Stack: PHP, Laravel, MySQL" />
-</p>
-
-**Other Technologies I've Used**
+<p>Some of the programming languages, tools, and security technologies I have used.</p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,postgresql,bootstrap,tailwindcss,react,jquery,html,css,git,github,postman" alt="Other Technologies" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,python,mysql,postgresql,bootstrap,tailwindcss,react,jquery,html,css,git,github,postman,linux" alt="Other Technologies" />
 </p>
+
+## Pentest and Security
+
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 
 ## GitHub Stats
-
 
 <p align="center">
   <img
