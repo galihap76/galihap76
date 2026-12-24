@@ -15,17 +15,7 @@ I work on both public and private projects. Some repositories are kept private, 
 
 ## Languages and Tools
 
-<p>Some of the programming languages, tools, and security technologies I have used.</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,python,mysql,postgresql,bootstrap,tailwindcss,react,jquery,html,css,git,github,postman,linux" alt="Other Technologies" />
-</p>
-
-## Pentest and Security
-
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+Currently, my primary stack is PHP and Laravel for build website or web application. I use Burp Suite for security testing, with other tools depending on the needs of each project.
 
 ## GitHub Stats
 
