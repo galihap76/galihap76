@@ -35,4 +35,4 @@ Currently, my primary stack is PHP and Laravel for build website or web applicat
 
 ---
 
-<sub>Most of my project documentation is written in Indonesian. Projects documented in English are intended for a broader international audience.</sub>
+> Most of my project documentation is written in Indonesian. Projects documented in English are intended for a broader international audience.
